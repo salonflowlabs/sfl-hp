@@ -9,6 +9,8 @@ Thumbs.db
 # ビルド作業用（内部管理）
 preview/
 public/preview/
+# 研修PDFの閲覧用画像は公開ファイルなので保存する（pdf-viewer.js が読む）
+!public/assets/pdf/preview/
 public/assets/images/reference/
 public/assets/original/
 
