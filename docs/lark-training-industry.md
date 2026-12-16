@@ -33,7 +33,7 @@
 
 | 場所 | 直すところ |
 |---|---|
-| `public/lark-training/index.html` | コース一覧の業種別カード（`id="course-<key>"`）。料金欄「業種別コース」の文と `#guide` へのリンク。FAQ「業種別の研修はありますか？」の本文・リンク・JSON-LD（「◯つのコース」の数も）。meta description |
+| `public/lark-training/index.html` | コース一覧の業種別カード（`id="course-<key>"`。左上の `industry-icon` に業種のアイコンを線画のSVGで入れる。24×24・線の太さ1.6・色は currentColor でほかのカードと同じ書き方）。料金欄「業種別コース」の文と `#guide` へのリンク。FAQ「業種別の研修はありますか？」の本文・リンク・JSON-LD（「◯つのコース」の数も）。meta description |
 | `public/services/index.html` | `#lark-education` のリンク |
 | `public/sitemap.xml` | `https://salonflowlab.com/lark-training/<key>/` |
 | `public/internal/index.html` | 料金の掲載箇所・ページ一覧 |

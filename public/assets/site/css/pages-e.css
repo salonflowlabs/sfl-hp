@@ -35,6 +35,8 @@ main { word-break: auto-phrase; }
 .industry-pick-head p { color: var(--muted); font-size: .95rem; }
 .industry-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 20px; }
 .industry-card { display: flex; flex-direction: column; gap: 10px; }
+.industry-card-head { display: flex; align-items: center; gap: 12px; }
+.industry-icon { flex: none; display: grid; place-items: center; width: 48px; height: 48px; border-radius: var(--radius-sm); background: var(--tint); color: var(--navy); }
 .industry-card h4 { font-size: 1.12rem; }
 .industry-card-text { font-size: .92rem; }
 .industry-card-links { margin-top: auto; padding-top: 6px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px 16px; }
