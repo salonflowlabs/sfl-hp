@@ -27,6 +27,7 @@ HTML/CSS/JavaScriptのみの静的サイトです。公開対象のファイル�
 - `npm run check:links`: HTML/CSS と `assets/site/js` 内のサイト内リンク・画像・**ページ間アンカー（#id）**を検査。
 - `npm run check:assets`: 未使用アセット検出。
 - `npm run check:font-weight`: 文字の太さ（700 以上はボタンだけ）を検査。
+- `npm run check:courses`: Lark DX研修のコースとPDFを検査（pdf-viewer.js の DOCS が正。PDF・閲覧用画像・「全◯ページ・◯MB」・PDFの版・業種別コースの載せ漏れ、macOS ではPDF本文の「両社」「案」などの表記も）。業種別コースを足す手順は `docs/lark-training-industry.md`。
 - `npm run check`: すべて。
 - `npm run deploy`: Cloudflare Pages へデプロイ（本番反映は必ず確認を取ってから）。
 - `node scripts/gsc.mjs query https://salonflowlab.com/ --dims page`: Search Console の検索データを表示（サービスアカウントの鍵は `~/.config/gsc/sa.json`。リポジトリに入れない）。

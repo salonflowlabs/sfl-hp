@@ -1,11 +1,13 @@
-/* /lark-training/ と /lark-training/home-nursing/ 専用の追加スタイル（site.css のトークンのみ使用） */
+/* /lark-training/ と業種別ページ（/lark-training/<業種>/）専用の追加スタイル（site.css のトークンのみ使用） */
 
 /* 文節の途中で改行しない（対応ブラウザのみ。非対応では通常の改行） */
 main { word-break: auto-phrase; }
+/* 途中で改行させない語句（「閲覧・保存」「Lark DX研修」など） */
+.nowrap { white-space: nowrap; }
 
 /* ---------- 研修コース一覧（#courses） ---------- */
-.course-pick { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; align-items: stretch; }
-@media (max-width: 760px) { .course-pick { grid-template-columns: 1fr; } }
+/* 通常コースは大きいカード1枚、業種別コースは小さいカードを並べる（業種が増えても列が増えるだけ） */
+.course-pick { display: grid; gap: 24px; }
 .course-pick-card { display: flex; flex-direction: column; gap: 14px; padding: 0; overflow: hidden; }
 .course-cover {
   display: block; padding: 20px 20px 0; background: var(--tint); border-bottom: 1px solid var(--line);
@@ -19,6 +21,24 @@ main { word-break: auto-phrase; }
 .course-time { display: flex; flex-wrap: wrap; gap: 4px 12px; font-size: .9rem; color: var(--muted); }
 .course-time strong { color: var(--navy); font-weight: var(--fw-number); }
 .course-pick-card-body .text-link { align-self: flex-start; }
+@media (min-width: 900px) {
+  .course-pick-main { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); gap: 0; }
+  .course-pick-main .course-cover { padding: 24px; border-bottom: 0; border-right: 1px solid var(--line); }
+  .course-pick-main .course-cover img { aspect-ratio: auto; border-bottom: 1px solid var(--line); border-radius: var(--radius-sm); }
+  .course-pick-main .course-pick-card-body { padding: 24px 28px; }
+}
+
+/* 業種別コース（小さいカード。PDFの表紙は各コースのページで見せる） */
+.industry-pick { margin-top: 48px; display: grid; gap: 20px; }
+.industry-pick-head { display: grid; gap: 8px; max-width: 760px; }
+.industry-pick-head h3 { font-size: 1.3rem; }
+.industry-pick-head p { color: var(--muted); font-size: .95rem; }
+.industry-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 20px; }
+.industry-card { display: flex; flex-direction: column; gap: 10px; }
+.industry-card h4 { font-size: 1.12rem; }
+.industry-card-text { font-size: .92rem; }
+.industry-card-links { margin-top: auto; padding-top: 6px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px 16px; }
+.industry-card-links .button { min-height: 44px; padding: 8px 18px; font-size: .9rem; }
 
 /* PDFの資料名・ページ数・容量・ボタンのまとまり */
 .pdf-box { margin-top: auto; padding: 16px; border: 1px solid var(--line); border-radius: var(--radius-sm); background: var(--white); display: grid; gap: 12px; }
