@@ -11,14 +11,14 @@
   </script>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
-  <title>SFL Lark企業研修｜15時間で学ぶ業務改善・Base構築｜合同会社SFL</title>
-  <meta name="description" content="合同会社SFLの法人向けLark研修。全5回・15時間（対面9時間＋オンライン6時間）で、Larkの基本操作から自社で使うBaseの構築・自動化まで実習します。基本研修料は1名360,000円（税別）。人材開発支援助成金の活用もご相談いただけます。">
+  <title>法人向けLark DX研修｜通常コース・訪問看護コース｜合同会社SFL</title>
+  <meta name="description" content="合同会社SFLの法人向けLark DX研修。見積業務を題材にした通常コース（全5回・15時間、対面9時間＋オンライン6時間）と、訪問看護事業所向けコース（全7回・15時間）を選べます。各コースの実践カリキュラム（PDF）はこのページから閲覧・ダウンロードできます。">
   <link rel="canonical" href="https://salonflowlab.com/lark-training/">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="ja_JP">
   <meta property="og:site_name" content="合同会社SFL">
-  <meta property="og:title" content="SFL Lark企業研修｜15時間で学ぶ業務改善・Base構築｜合同会社SFL">
-  <meta property="og:description" content="全5回・15時間で、Larkの基本から自社で使うBaseの構築まで。業務を改善できる担当者を育てる法人向け研修です。">
+  <meta property="og:title" content="法人向けLark DX研修｜通常コース・訪問看護コース｜合同会社SFL">
+  <meta property="og:description" content="通常コースと訪問看護事業所向けコースから選べる法人向けLark研修。各コースの実践カリキュラム（PDF）を閲覧・ダウンロードできます。">
   <meta property="og:url" content="https://salonflowlab.com/lark-training/">
   <meta property="og:image" content="https://salonflowlab.com/assets/site/img/sfl-og-image.jpg">
   <meta name="twitter:card" content="summary_large_image">
@@ -28,8 +28,10 @@
   <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;600;700&family=Noto+Serif+JP:wght@500;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="/assets/site/css/site.css?v=20261010-10">
   <link rel="stylesheet" href="/assets/site/css/pages-a.css?v=20261010-1">
+  <link rel="stylesheet" href="/assets/site/css/pages-e.css?v=20261215-1">
   <script defer src="/assets/site/js/data.js?v=20261006-1"></script>
   <script defer src="/assets/site/js/site.js?v=20261009-1"></script>
+  <script defer src="/assets/site/js/pdf-viewer.js?v=20261215-1"></script>
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -37,9 +39,9 @@
       {
         "@type": "Course",
         "@id": "https://salonflowlab.com/lark-training/#course",
-        "url": "https://salonflowlab.com/lark-training/",
-        "name": "SFL Lark企業研修",
-        "description": "Larkの基本操作から、自社で使うBaseの構築・自動化までを全5回・15時間（対面9時間＋オンライン6時間）で実習する法人向け研修。",
+        "url": "https://salonflowlab.com/lark-training/#standard",
+        "name": "Lark DX研修 通常コース",
+        "description": "架空の顧客の見積依頼を題材に、受付フォーム・顧客と案件の台帳・価格承認の自動通知・集計画面をLarkで作り、担当を交代して検証する法人向け研修。全5回・15時間（対面9時間＋オンライン6時間）。",
         "inLanguage": "ja-JP",
         "provider": { "@id": "https://salonflowlab.com/#organization" },
         "timeRequired": "PT15H",
@@ -55,19 +57,20 @@
         "itemListElement": [
           { "@type": "ListItem", "position": 1, "name": "ホーム", "item": "https://salonflowlab.com/" },
           { "@type": "ListItem", "position": 2, "name": "法人研修", "item": "https://salonflowlab.com/services/#corporate-training" },
-          { "@type": "ListItem", "position": 3, "name": "SFL Lark企業研修", "item": "https://salonflowlab.com/lark-training/" }
+          { "@type": "ListItem", "position": 3, "name": "Lark DX研修", "item": "https://salonflowlab.com/lark-training/" }
         ]
       },
       {
         "@type": "FAQPage",
         "@id": "https://salonflowlab.com/lark-training/#faq",
         "mainEntity": [
-          { "@type": "Question", "name": "Larkをまったく触ったことがない社員がいても大丈夫ですか？", "acceptedAnswer": { "@type": "Answer", "text": "はい。事前準備（DAY0）でインストールと初期設定をご案内し、研修はチャットや資料共有などの基本から進めます。プログラミングの経験は不要です。" } },
-          { "@type": "Question", "name": "研修は、どのような形式・日程で実施しますか？", "acceptedAnswer": { "@type": "Answer", "text": "全5回・合計15時間で、たとえばDAY1は対面5時間、DAY2〜4は各2時間のオンライン（同時双方向）、DAY5は対面4時間です。各回の時間配分・日程・会場は企業ごとに調整し、連続した日程である必要はありません。DAY0の事前準備は研修時間に含めません。" } },
-          { "@type": "Question", "name": "研修では、どのようなBaseを作りますか？", "acceptedAnswer": { "@type": "Answer", "text": "フォームでのデータ収集、ビューでの整理、テーブルの関連付けなど、全5回のカリキュラムに沿ってBaseを作成します。入力・共有・集計・自動通知までの流れを実習します。" } },
-          { "@type": "Question", "name": "個人や個人事業主も参加できますか？", "acceptedAnswer": { "@type": "Answer", "text": "一般参加枠をご利用いただけます。1時間あたり24,000円（税別）で、参加できる回と日程をご案内します。個人負担での受講や、雇用保険被保険者ではない事業主本人の受講は、このページの法人向け助成金試算の対象ではありません。" } },
+          { "@type": "Question", "name": "Larkをまったく触ったことがない社員がいても大丈夫ですか？", "acceptedAnswer": { "@type": "Answer", "text": "はい。事前準備（DAY0）でログインと演習用Baseの準備をご案内し、研修はチャットや資料共有などの基本から進めます。プログラミングの経験は不要です。" } },
+          { "@type": "Question", "name": "研修は、どのような形式・日程で実施しますか？", "acceptedAnswer": { "@type": "Answer", "text": "通常コースは全5回・合計15時間で、DAY1は対面5時間、DAY2〜4は各2時間のオンライン（同時双方向）、DAY5は対面4時間です。日程・会場は企業ごとに調整し、連続した日程である必要はありません。DAY0の事前準備は研修時間に含めません。" } },
+          { "@type": "Question", "name": "研修では、どのようなBaseを作りますか？", "acceptedAnswer": { "@type": "Answer", "text": "通常コースでは、架空の顧客「青葉商店」の見積依頼を題材に、受付フォーム、顧客・案件・見積の版を結ぶ台帳、価格承認の自動通知、未回答件数と見積額の集計画面を作ります。実際の顧客データは使いません。" } },
+          { "@type": "Question", "name": "業種別の研修はありますか？", "acceptedAnswer": { "@type": "Answer", "text": "訪問看護事業所向けのコースがあります。訪問予定の変更や訪問看護指示書の更新、多職種の申し送りを題材にした全7回・15時間のオンライン研修です。内容は「訪問看護事業所向け Lark DX研修」のページでご案内しています。" } },
+          { "@type": "Question", "name": "個人や個人事業主も参加できますか？", "acceptedAnswer": { "@type": "Answer", "text": "一般参加枠をご利用いただけます。1時間あたり24,000円（税別）で、参加できる回と日程をご案内します。個人負担での受講や、雇用保険被保険者ではない事業主本人の受講は、法人向けの人材開発支援助成金の対象になりません。" } },
           { "@type": "Question", "name": "Larkの利用料は研修費に含まれますか？", "acceptedAnswer": { "@type": "Answer", "text": "含まれません。Larkの利用料は研修費とは別です。必要な機能・利用人数・データ量に合わせて、受講前にプランと費用をご確認いただきます。すでにLarkを利用中の企業は、現在の環境を確認して進めます。" } },
-          { "@type": "Question", "name": "Lark研修を受ければ、必ず助成金が支給されますか？", "acceptedAnswer": { "@type": "Answer", "text": "いいえ。企業のDX計画、受講者、訓練内容・時間、経費負担などの要件を満たす必要があり、支給可否は労働局が審査します。基本操作だけの講習が一律に対象になるわけではないため、研修開始前に管轄労働局または社会保険労務士へ確認します。" } }
+          { "@type": "Question", "name": "人材開発支援助成金を利用できますか？", "acceptedAnswer": { "@type": "Answer", "text": "「事業展開等リスキリング支援コース」の活用をご検討いただけます。対象となる内容・時間・経費は、事業所のDX計画、受講者の職務、受講実績などをもとに管轄労働局が審査します。支給を保証するものではありません。研修開始前に管轄労働局または社会保険労務士にご確認ください。" } }
         ]
       }
     ]
@@ -83,33 +86,87 @@
           <ol>
             <li><a href="/">ホーム</a></li>
             <li><a href="/services/#corporate-training">法人研修</a></li>
-            <li aria-current="page">SFL Lark企業研修</li>
+            <li aria-current="page">Lark DX研修</li>
           </ol>
         </nav>
-        <p class="eyebrow">SFL Lark Training｜法人向け研修</p>
-        <h1>Larkで、業務を改善できる担当者を育てる</h1>
-        <p class="lead">連絡・資料・業務データをLarkにまとめ、基本操作から自社で使うBaseの構築・自動化まで実習する法人向け研修です。対面とオンラインを組み合わせた全5回・15時間で、講師に質問しながら手を動かして学びます。</p>
-        <div class="spec-grid" style="margin-top:24px">
-          <div><span>研修時間</span><strong>全5回・15時間</strong><small>対面9時間＋オンライン6時間</small></div>
-          <div><span>基本研修料</span><strong>360,000円</strong><small>1名あたり・税別</small></div>
-          <div><span>日程・会場</span><strong>企業ごとに調整</strong><small>全国対応</small></div>
-          <div><span>制度活用</span><strong>助成金の相談</strong><small>人材開発支援助成金</small></div>
-        </div>
-        <div class="page-hero-actions">
-          <a class="button button-primary" href="/contact/">研修について相談する<span class="arrow" aria-hidden="true">→</span></a>
-          <a class="button button-secondary" href="#curriculum">カリキュラムを見る<span class="arrow" aria-hidden="true">↓</span></a>
-        </div>
+        <p class="eyebrow">SFL Lark DX Training｜法人向け研修</p>
+        <h1>法人向けLark DX研修</h1>
+        <p class="lead">業務の流れに沿ってLarkで台帳と通知の仕組みを作り、担当が替わっても仕事が止まらない状態を目指す法人向け研修です。通常コースと訪問看護事業所向けコースから、研修内容と資料を選べます。</p>
         <nav class="page-nav" aria-label="ページ内リンク">
-          <a href="#issues">よくある課題</a>
-          <a href="#goals">到達目標</a>
-          <a href="#spec">受講仕様</a>
+          <a href="#courses">研修コース一覧</a>
+          <a href="#standard">通常コース</a>
           <a href="#curriculum">カリキュラム</a>
-          <a href="#outputs">活用例・成果物</a>
+          <a href="#outputs">演習例・成果物</a>
           <a href="#price">料金</a>
           <a href="#grant">助成金</a>
-          <a href="#prepare">参加準備</a>
           <a href="#faq">よくあるご質問</a>
         </nav>
+      </div>
+    </section>
+
+    <section class="section" id="courses" aria-labelledby="courses-title">
+      <div class="shell">
+        <div class="section-head" data-reveal>
+          <p class="eyebrow">Courses</p>
+          <h2 id="courses-title">研修コースを選ぶ</h2>
+          <p class="lead">どちらも全15時間の法人向け研修です。研修内容のページに進まなくても、資料（PDF）をこの場で閲覧・保存できます。</p>
+        </div>
+        <div class="course-pick">
+          <article class="card course-pick-card" id="course-standard" data-reveal>
+            <a class="course-cover" href="/assets/pdf/sfl-lark-standard-15h.pdf?v=20261215" data-pdf-view="standard" target="_blank" rel="noopener" aria-label="通常コースのPDFを見る（表紙から表示）">
+              <img src="/assets/pdf/preview/standard-cover.jpg" alt="" width="800" height="565" loading="lazy">
+            </a>
+            <div class="course-card-body">
+              <p class="course-target">営業事務・見積担当者向け</p>
+              <h3>Lark DX研修 通常コース</h3>
+              <p class="course-time"><strong>全5回・15時間</strong><span>対面9時間＋オンライン6時間</span></p>
+              <p>見積依頼の受付から価格承認、回答まで。担当が替わっても対応状況を追える台帳と通知の仕組みを作ります。</p>
+              <a class="text-link" href="#standard">研修内容を見る<span class="visually-hidden">（通常コース）</span><span class="arrow" aria-hidden="true">↓</span></a>
+              <div class="pdf-box">
+                <p class="pdf-box-name"><strong>実践カリキュラム</strong>PDF・全10ページ・2.35MB</p>
+                <div class="pdf-box-actions">
+                  <a class="button button-secondary" href="/assets/pdf/sfl-lark-standard-15h.pdf?v=20261215" data-pdf-view="standard" target="_blank" rel="noopener" aria-label="通常コースのPDFを見る">PDFを見る</a>
+                  <a class="button button-primary" href="/assets/pdf/sfl-lark-standard-15h.pdf?v=20261215" download="SFL_LarkDX研修_通常コース_実践カリキュラム.pdf" aria-label="通常コースのPDFをダウンロード">PDFをダウンロード</a>
+                </div>
+              </div>
+            </div>
+          </article>
+          <article class="card course-pick-card" id="course-home-nursing" data-reveal>
+            <a class="course-cover" href="/assets/pdf/sfl-lark-home-nursing-15h.pdf?v=20261215" data-pdf-view="home-nursing" target="_blank" rel="noopener" aria-label="訪問看護コースのPDFを見る（表紙から表示）">
+              <img src="/assets/pdf/preview/home-nursing-cover.jpg" alt="" width="800" height="450" loading="lazy">
+            </a>
+            <div class="course-card-body">
+              <p class="course-target">訪問看護ステーション向け</p>
+              <h3>訪問看護事業所向け Lark DX研修</h3>
+              <p class="course-time"><strong>全7回・15時間</strong><span>オンライン（同時双方向）</span></p>
+              <p>訪問予定の変更、指示書の更新、看護師とリハビリ職の申し送りを、担当者の確認まで追える仕組みを学びます。</p>
+              <a class="text-link" href="/lark-training/home-nursing/">研修内容を見る<span class="visually-hidden">（訪問看護コース）</span><span class="arrow" aria-hidden="true">→</span></a>
+              <div class="pdf-box">
+                <p class="pdf-box-name"><strong>研修カリキュラム</strong>PDF・全12ページ・1.52MB</p>
+                <div class="pdf-box-actions">
+                  <a class="button button-secondary" href="/assets/pdf/sfl-lark-home-nursing-15h.pdf?v=20261215" data-pdf-view="home-nursing" target="_blank" rel="noopener" aria-label="訪問看護コースのPDFを見る">PDFを見る</a>
+                  <a class="button button-primary" href="/assets/pdf/sfl-lark-home-nursing-15h.pdf?v=20261215" download="SFL_訪問看護事業所向けLarkDX研修_カリキュラム.pdf" aria-label="訪問看護コースのPDFをダウンロード">PDFをダウンロード</a>
+                </div>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-cream" id="standard" aria-labelledby="standard-title">
+      <div class="shell">
+        <div class="section-head" data-reveal>
+          <p class="eyebrow">Standard Course｜通常コース</p>
+          <h2 id="standard-title">見積依頼の受付から回答までを学ぶ</h2>
+          <p class="lead">架空の顧客「青葉商店」から届いた見積依頼を、営業と購買が交代で処理します。Lark Base（業務用データベース）で、必要な情報がそろった案件を担当者に渡し、回答の遅れや金額のずれを発見する方法を学びます。</p>
+        </div>
+        <div class="spec-grid" data-reveal>
+          <div><span>研修時間</span><strong>全5回・15時間</strong><small>対面9時間＋オンライン6時間</small></div>
+          <div><span>職務別演習</span><strong>13時間</strong><small>共通基礎2時間・うちBase実習8時間30分</small></div>
+          <div><span>基本研修料</span><strong>360,000円</strong><small>1名あたり・税別</small></div>
+          <div><span>対象</span><strong>営業事務・見積担当</strong><small>見積の受付・回答の担当者</small></div>
+        </div>
       </div>
     </section>
 
@@ -157,14 +214,14 @@
         <div class="section-head" data-reveal>
           <p class="eyebrow">03 / Goals</p>
           <h2 id="goals-title">チームで運用できる状態を目指す、5つの到達目標</h2>
-          <p class="lead">目指すのは、Larkでの連携と社内データベースを、自分たちで運用・改善できる状態です。</p>
+          <p class="lead">目指すのは、Larkでの連携と業務の台帳を、自分たちで運用・改善し、別の担当者にも引き継げる状態です。</p>
         </div>
         <ul class="topic-list" data-reveal>
           <li><span class="num">01</span><div><h3>チームの連絡・情報共有をLarkに集約する</h3><p>チャット・Docs・Drive・Wikiで、会話・資料・ファイル・ナレッジの置き場所を整理し、「探す時間」と「聞く手間」を減らします。</p></div></li>
           <li><span class="num">02</span><div><h3>予定とタスクを「誰が・何を・いつまでに」で共有する</h3><p>カレンダーとタスクで予定・担当者・期限・進捗をチームで確認し、口頭確認や伝達漏れを減らします。</p></div></li>
-          <li><span class="num">03</span><div><h3>顧客・案件・社内申請などのBaseを自分たちで構築する</h3><p>正規化、テーブルの関連付け、数式、自動化を学び、担当者だけに依存しない管理方法を身につけます。</p></div></li>
+          <li><span class="num">03</span><div><h3>顧客・案件・見積を結ぶ台帳を自分たちで構築する</h3><p>テーブルの関連付け、数式、自動化を学び、担当者だけに依存しない管理方法を身につけます。</p></div></li>
           <li><span class="num">04</span><div><h3>AIと相談しながら、データベースを設計・改善する</h3><p>「データをどう分けるか」「どの項目が必要か」をAIと検討し、設計を自分たちで判断・改善する力を育てます。</p></div></li>
-          <li><span class="num">05</span><div><h3>研修後に使えるBaseと運用手順を残す</h3><p>毎回の演習でBaseを積み上げ、最終回に動作確認と発表を行います。共有権限・通知先を確認し、実務での活用につなげます。</p></div></li>
+          <li><span class="num">05</span><div><h3>担当を交代して、手順書だけで仕事が回るか検証する</h3><p>最終回は作成者と代行者を交代し、別の受講者が手順書を見て見積を回答まで進めます。通知先と集計結果を照合し、つまずいた手順を直して引き継げる形に仕上げます。</p></div></li>
         </ul>
       </div>
     </section>
@@ -174,22 +231,23 @@
         <div class="stack" data-reveal>
           <p class="eyebrow">04 / Course Spec</p>
           <h2 id="spec-title">受講仕様</h2>
-          <p>初回と最終回は対面、中間の3回は同時双方向のオンラインです。毎回Baseに触れ、15時間のうち合計8時間以上をBase実習に充てます。</p>
+          <p>初回と最終回は対面、中間の3回は同時双方向のオンラインです。架空の顧客の見積依頼を教材に、演習用の台帳（Lark Base）を毎回積み上げ、15時間のうち8時間30分をBase実習に充てます。</p>
           <dl class="def-table">
             <dt>受講スタイル</dt><dd>対面2回＋オンライン3回（同時双方向）</dd>
-            <dt>期間・時間</dt><dd>全5回・計15時間（例：5時間＋2時間＋2時間＋2時間＋4時間）／各回の時間配分は貴社と調整</dd>
-            <dt>Base実習</dt><dd>15時間のうち合計8時間以上／毎回少しずつ構築</dd>
-            <dt>事前準備</dt><dd>DAY0：アプリ準備・事前動画4本・自習30〜60分（15時間・助成対象時間には含めません）</dd>
+            <dt>期間・時間</dt><dd>全5回・計15時間（5時間＋2時間＋2時間＋2時間＋4時間）／各回5分の休憩を含む所要時間は計15時間25分</dd>
+            <dt>時間の内訳</dt><dd>共通基礎2時間・職務別演習13時間（うちBase実習8時間30分）</dd>
+            <dt>教材</dt><dd>架空の顧客「青葉商店」の見積依頼票と、演習用の台帳（実案件・実データは使いません）</dd>
+            <dt>事前準備</dt><dd>DAY0：ログインと演習用Baseの準備・事前動画4本・自習30〜60分（15時間には含めません）</dd>
             <dt>動画教材</dt><dd>全36本／予習・復習用の補助教材（15時間の実訓練には含めません）</dd>
-            <dt>対象レベル</dt><dd>Lark未経験の方を含む、貴社の担当者様</dd>
+            <dt>対象</dt><dd>営業事務・見積の受付／回答の担当者（Lark未経験の方を含む）</dd>
             <dt>申込み単位</dt><dd>貴社単位（法人契約・企業内研修）</dd>
             <dt>日程・会場</dt><dd>貴社のご都合・受講人数に合わせて個別に調整</dd>
             <dt>研修費用</dt><dd>基本研修料：1名360,000円（税別）／実施条件に応じて最終見積もり</dd>
           </dl>
         </div>
         <figure class="figure-frame" data-reveal>
-          <img src="/assets/site/img/kazu-lark-master.webp" alt="Lark Master 2026の会場で撮影された記念写真" width="800" height="1000" loading="lazy">
-          <figcaption>Lark講座担当講師のKazu先生。講師の経歴は<a href="/instructors/">講師・支援体制</a>でご紹介しています。</figcaption>
+          <img src="/assets/site/img/kazu-lark-master.webp" alt="Lark Master 2026会場での後藤和輝講師の記念写真" width="800" height="1000" loading="lazy">
+          <figcaption>メイン講師の後藤 和輝（Kazu先生）。講師の経歴は<a href="/instructors/">講師・支援体制</a>でご紹介しています。</figcaption>
         </figure>
       </div>
     </section>
@@ -198,88 +256,104 @@
       <div class="shell stack-lg">
         <div class="section-head mt-0" data-reveal>
           <p class="eyebrow">05 / Curriculum｜DAY0〜5</p>
-          <h2 id="curriculum-title">対面で立ち上げ、オンラインで積み上げ、対面で仕上げる</h2>
-          <p class="lead">「SFL Lark導入講座」をもとに、法人研修向けに構成した全5回のプログラムです。Baseは初回から少しずつ構築します。DAY0は各自で行う事前準備で、研修時間に含めません。</p>
+          <h2 id="curriculum-title">全5回のカリキュラム</h2>
+          <p class="lead">共通基礎2時間と職務別演習13時間。そのうち8時間30分は、Baseで台帳を作り、通知先や集計結果を検証します。DAY0は各自で行う事前準備で、研修時間に含めません。</p>
         </div>
         <div class="stack">
           <article class="card" data-reveal>
-            <div class="card-head"><span class="tag">DAY 0</span><span class="tag tag-outline">事前・各自オンライン｜研修時間・助成対象外</span></div>
-            <h3>アプリの準備を済ませる</h3>
-            <p>初回の実習にすぐ取り組めるよう、受講前に各自で準備します。</p>
-            <details class="disclosure"><summary><span class="label">学習内容・実習ワークを見る</span></summary><div class="disclosure-body">
-              <ul class="dot-list"><li>Larkアプリのインストール・アカウント登録</li><li>プロフィール・通知設定と、受講する組織への参加確認</li></ul>
-              <p><strong>実習ワーク：</strong>パソコンでLarkにログインし、チャット・Docs・Baseを開けることを確認します。事前動画を使って基本設定を済ませます。</p>
-              <p class="note">この回で整えるもの：Larkアカウント・通知設定・実習に使う環境</p>
-            </div></details>
+            <div class="card-head"><span class="tag">DAY 0</span><span class="tag tag-outline">事前・各自オンライン｜研修時間外</span></div>
+            <h3>ログインと演習用Baseの準備</h3>
+            <p>初回の実習にすぐ取り組めるよう、受講前に各自でLarkにログインし、演習用のBaseを開いて編集できることを確認します。</p>
           </article>
           <article class="card" data-reveal>
             <div class="card-head"><span class="tag">DAY 1</span><span class="tag tag-outline">対面｜5時間</span></div>
-            <h3>Lark運用の土台を作り、使いこなせる力を習得する</h3>
-            <p>基本操作を学び、情報の置き場所と連絡ルールを整理します。初回からBaseを使い、データを集める流れを体験します。</p>
-            <details class="disclosure"><summary><span class="label">学習内容・実習ワークを見る</span></summary><div class="disclosure-body">
-              <ul class="dot-list"><li>メッセージの基本操作：送信・リアクション・スレッド返信・既読確認</li><li>Docs・Drive・Wikiを使った情報共有と、資料の置き場所の整理</li><li>Baseの基本概念と、フォームによるデータ収集</li></ul>
-              <p><strong>実習ワーク：</strong>チームのメッセージ運用ルールと、Docs・Drive・Wikiに置くものを決めます。Baseで質問フォームを作成し、共有して回答を集めます。</p>
-              <p class="note">この回で整えるもの：連絡・情報共有のルールと、回答が集まるBaseフォーム</p>
+            <h3>見積の受付漏れと差し戻しを防ぐ</h3>
+            <p>品番・数量・回答期限を受け付けるフォームを作ります。数量が空欄の依頼は確認待ちとし、情報がそろってから見積担当に渡します。</p>
+            <details class="disclosure"><summary><span class="label">ゴール・できあがるものを見る</span></summary><div class="disclosure-body">
+              <dl class="day-meta">
+                <dt>今日のゴール</dt><dd>見積に必要な項目と不足時の扱いを決め、有効な依頼だけを見積担当に渡せる。</dd>
+                <dt>時間の内訳</dt><dd>共通基礎60分（チャット・Docs・Drive・Wikiの基本操作）／職務別演習240分（うちBase150分）</dd>
+                <dt>できあがるもの</dt><dd>見積受付票、案件別の受付台帳、記入不足のときの振り分け表</dd>
+                <dt>できたか確かめる</dt><dd>正常例は見積担当に渡り、数量不明の例は確認待ちに残る。受講者が2件の違いを説明できる。</dd>
+              </dl>
             </div></details>
           </article>
           <article class="card" data-reveal>
             <div class="card-head"><span class="tag">DAY 2</span><span class="tag tag-outline">オンライン（同時双方向）｜2時間</span></div>
-            <h3>予定管理をLarkに集約する力を習得する</h3>
-            <p>カレンダーで予定を共有し、Baseのビューを使い分けて情報を見やすく整理します。</p>
-            <details class="disclosure"><summary><span class="label">学習内容・実習ワークを見る</span></summary><div class="disclosure-body">
-              <ul class="dot-list"><li>カレンダーへの予定登録・共有・空き時間検索</li><li>Baseのカンバン・カレンダービューによる情報整理</li></ul>
-              <p><strong>実習ワーク：</strong>予定を登録してチームで共有し、空き時間を探して日程調整を体験します。DAY1で集めたデータをカンバン・カレンダービューで確認します。</p>
-              <p class="note">この回で整えるもの：共有カレンダーと、状況・日程を見渡せるBaseのビュー</p>
+            <h3>顧客への回答期限から社内の締切を逆算する</h3>
+            <p>原価照会や価格承認に必要な時間から、購買担当の確認期限を決めます。回答期限が早まった場合に、対応が遅れている案件を探します。</p>
+            <details class="disclosure"><summary><span class="label">ゴール・できあがるものを見る</span></summary><div class="disclosure-body">
+              <dl class="day-meta">
+                <dt>今日のゴール</dt><dd>顧客への回答期限と社内の原価確認期限を分け、回答に間に合わない案件を見つけられる。</dd>
+                <dt>時間の内訳</dt><dd>共通基礎30分（カレンダーの基本操作）／職務別演習90分（うちBase45分）</dd>
+                <dt>できあがるもの</dt><dd>原価確認の共有予定、案件別の期限表、対応が遅れている案件の一覧</dd>
+                <dt>できたか確かめる</dt><dd>原価確認が遅れた1件を抽出し、回答済みの案件と区別して、誰に確認を依頼するか答えられる。</dd>
+              </dl>
             </div></details>
           </article>
           <article class="card" data-reveal>
             <div class="card-head"><span class="tag">DAY 3</span><span class="tag tag-outline">オンライン（同時双方向）｜2時間</span></div>
-            <h3>タスク管理をLarkに集約する力を身につける</h3>
-            <p>業務連絡をタスクに変え、担当・期限を明確にします。Baseにテーブルを追加する理由を理解し、データ設計の基礎を学びます。</p>
-            <details class="disclosure"><summary><span class="label">学習内容・実習ワークを見る</span></summary><div class="disclosure-body">
-              <ul class="dot-list"><li>チャット・Docsの内容をタスクに変換し、担当者・期限・進捗を管理</li><li>テーブルを追加する理由と、データベース設計の考え方</li></ul>
-              <p><strong>実習ワーク：</strong>チャットやDocsのやりとりからタスクを作成し、顧客・案件・担当者など、別テーブルで管理するとよい情報を整理します。</p>
-              <p class="note">この回で整えるもの：担当・期限のあるタスクと、必要なテーブルの構成案</p>
+            <h3>原価照会・価格承認・見積書送付を引き継ぐ</h3>
+            <p>購買・営業責任者・営業事務の役割を分けます。承認者と承認日時を記録し、代行者が送付できる状態かどうかを判断します。</p>
+            <details class="disclosure"><summary><span class="label">ゴール・できあがるものを見る</span></summary><div class="disclosure-body">
+              <dl class="day-meta">
+                <dt>今日のゴール</dt><dd>見積回答までの分担と完了条件を決め、価格の承認待ちで止まった仕事を引き継げる。</dd>
+                <dt>時間の内訳</dt><dd>共通基礎30分（タスクの基本操作）／職務別演習90分（うちBase30分）</dd>
+                <dt>できあがるもの</dt><dd>担当・期限・完了条件つきの見積タスク、顧客台帳と案件台帳の項目案</dd>
+                <dt>できたか確かめる</dt><dd>代行者が承認待ちの案件から担当者と期限を答え、見積書を送付できる条件を説明できる。</dd>
+              </dl>
             </div></details>
           </article>
           <article class="card" data-reveal>
             <div class="card-head"><span class="tag">DAY 4</span><span class="tag tag-outline">オンライン（同時双方向）｜2時間</span></div>
-            <h3>社内データベースを作れる力を習得する</h3>
-            <p>AIを壁打ち相手にしながらデータを整理し、複数のテーブルをつなぐBaseを構築します。</p>
-            <details class="disclosure"><summary><span class="label">学習内容・実習ワークを見る</span></summary><div class="disclosure-body">
-              <ul class="dot-list"><li>重複を減らして情報を分ける正規化と、AIを使った設計の検討</li><li>数式・複数テーブルの双方向リンクを使った関連付けと集計</li></ul>
-              <p><strong>実習ワーク：</strong>顧客・案件などのリストを、AIと相談しながらどう分けるかを判断します。双方向リンクと数式で、関連情報と集計結果を確認します。</p>
-              <p class="note">この回で整えるもの：整理された複数テーブルと、双方向リンク・数式による集計</p>
+            <h3>再見積の履歴を残し、最新版だけを集計する</h3>
+            <p>AIの提案を比べ、顧客・案件・見積の版を分けて管理します。旧版を残したまま、最新版の合計額を手計算と照合します。</p>
+            <details class="disclosure"><summary><span class="label">ゴール・できあがるものを見る</span></summary><div class="disclosure-body">
+              <dl class="day-meta">
+                <dt>今日のゴール</dt><dd>顧客別に案件と見積の版をたどり、旧版を二重に足さずに有効な見積総額を出せる。</dd>
+                <dt>時間の内訳</dt><dd>職務別演習120分（うちBase105分）</dd>
+                <dt>できあがるもの</dt><dd>改訂履歴をたどれる見積台帳、最新版を選ぶ条件、顧客別の集計表</dd>
+                <dt>できたか確かめる</dt><dd>旧版を残しても、有効な2案件で35,000円になる。旧版の18,000円が外れる理由を説明できる。</dd>
+              </dl>
             </div></details>
           </article>
           <article class="card" data-reveal>
             <div class="card-head"><span class="tag">DAY 5</span><span class="tag tag-outline">対面｜4時間</span></div>
-            <h3>AIを活用し、データベースを仕上げる力を身につける</h3>
-            <p>AIを使って改善を検討し、集計・自動通知・ダッシュボードを組み合わせてBaseを完成させます。</p>
-            <details class="disclosure"><summary><span class="label">学習内容・実習ワークを見る</span></summary><div class="disclosure-body">
-              <ul class="dot-list"><li>Lookupによる参照、オートメーション、ダッシュボード、業務フローの整理</li><li>Baseの仕上げ、共有権限・通知先・動作の確認と、完成した内容の発表</li></ul>
-              <p><strong>実習ワーク：</strong>関連情報の参照、自動通知、ダッシュボードを設定し、入力から確認・通知までの流れを動かします。完成したBaseを発表し、実務で使うための運用手順を整理します。</p>
-              <p class="note">この回で整えるもの：完成したBase・ダッシュボード・自動通知・運用手順と発表</p>
+            <h3>承認の通知と回答漏れを検証する</h3>
+            <p>承認待ちに変えたときだけ責任者に通知し、備考の修正で再通知されないことを確認します。担当を交代し、手順書を使って回答します。</p>
+            <details class="disclosure"><summary><span class="label">ゴール・できあがるものを見る</span></summary><div class="disclosure-body">
+              <dl class="day-meta">
+                <dt>今日のゴール</dt><dd>承認依頼を適切な相手に届け、未回答案件と見積総額を確認し、代行者に引き継げる。</dd>
+                <dt>時間の内訳</dt><dd>職務別演習240分（うちBase180分）</dd>
+                <dt>できあがるもの</dt><dd>価格承認の自動通知、未回答と見積額の集計画面、教材案件用の引き継ぎ手順書</dd>
+                <dt>できたか確かめる</dt><dd>承認通知は1件。代行者が回答を記録すると未回答が1件減り、見積総額は35,000円のままになる。</dd>
+              </dl>
             </div></details>
           </article>
         </div>
         <div class="stack" data-reveal>
-          <h3>各回の時間配分（例）</h3>
+          <h3>各回の時間表</h3>
           <div class="table-scroll">
-            <table class="price-table">
-              <thead><tr><th scope="col">回</th><th scope="col">形式</th><th scope="col">時間</th><th scope="col">身につく力・準備</th></tr></thead>
+            <table class="price-table stack-table">
+              <thead><tr><th scope="col">回</th><th scope="col">形式</th><th scope="col" class="num">研修時間</th><th scope="col" class="num">共通基礎</th><th scope="col" class="num">職務別演習</th><th scope="col" class="num">うちBase</th><th scope="col">扱う業務</th></tr></thead>
               <tbody>
-                <tr><td>DAY0</td><td>事前・各自オンライン</td><td>研修時間外</td><td>アプリの準備を済ませる</td></tr>
-                <tr><td>DAY1</td><td>対面</td><td>5時間</td><td>Lark運用の土台を作り、使いこなせる力を習得する</td></tr>
-                <tr><td>DAY2</td><td>オンライン（同時双方向）</td><td>2時間</td><td>予定管理をLarkに集約する力を習得する</td></tr>
-                <tr><td>DAY3</td><td>オンライン（同時双方向）</td><td>2時間</td><td>タスク管理をLarkに集約する力を身につける</td></tr>
-                <tr><td>DAY4</td><td>オンライン（同時双方向）</td><td>2時間</td><td>社内データベースを作れる力を習得する</td></tr>
-                <tr><td>DAY5</td><td>対面</td><td>4時間</td><td>AIを活用し、データベースを仕上げる力を身につける</td></tr>
-                <tr><th scope="row">合計</th><td>対面9時間・オンライン6時間</td><td>15時間</td><td>うちBase実習に8時間以上</td></tr>
+                <tr><th scope="row">DAY 1</th><td data-label="形式">対面</td><td class="num" data-label="研修時間">5時間</td><td class="num" data-label="共通基礎">60分</td><td class="num" data-label="職務別演習">240分</td><td class="num" data-label="うちBase">150分</td><td data-label="扱う業務">見積の受付可否と不足項目の判定</td></tr>
+                <tr><th scope="row">DAY 2</th><td data-label="形式">オンライン（同時双方向）</td><td class="num" data-label="研修時間">2時間</td><td class="num" data-label="共通基礎">30分</td><td class="num" data-label="職務別演習">90分</td><td class="num" data-label="うちBase">45分</td><td data-label="扱う業務">原価照会の締切と回答遅延の把握</td></tr>
+                <tr><th scope="row">DAY 3</th><td data-label="形式">オンライン（同時双方向）</td><td class="num" data-label="研修時間">2時間</td><td class="num" data-label="共通基礎">30分</td><td class="num" data-label="職務別演習">90分</td><td class="num" data-label="うちBase">30分</td><td data-label="扱う業務">価格承認と見積書送付の引き継ぎ</td></tr>
+                <tr><th scope="row">DAY 4</th><td data-label="形式">オンライン（同時双方向）</td><td class="num" data-label="研修時間">2時間</td><td class="num" data-label="共通基礎">0分</td><td class="num" data-label="職務別演習">120分</td><td class="num" data-label="うちBase">105分</td><td data-label="扱う業務">見積改訂履歴と有効版の金額照合</td></tr>
+                <tr><th scope="row">DAY 5</th><td data-label="形式">対面</td><td class="num" data-label="研修時間">4時間</td><td class="num" data-label="共通基礎">0分</td><td class="num" data-label="職務別演習">240分</td><td class="num" data-label="うちBase">180分</td><td data-label="扱う業務">価格承認の通知と回答漏れの検証</td></tr>
+                <tr><th scope="row">合計</th><td data-label="形式">対面9時間・オンライン6時間</td><td class="num" data-label="研修時間">15時間</td><td class="num" data-label="共通基礎">2時間</td><td class="num" data-label="職務別演習">13時間</td><td class="num" data-label="うちBase">8時間30分</td><td data-label="扱う業務">休憩込みの所要時間 15時間25分</td></tr>
               </tbody>
             </table>
           </div>
-          <p class="note">各回の時間配分は一例で、合計15時間の範囲で貴社と調整します。DAY0・事前動画・自習・休憩は15時間に含めません。助成対象となる時間・内容は、所定の要件と審査により判断されます。</p>
+          <p class="note">各回に5分の休憩があり、所要時間は計15時間25分です。事前のログイン確認は研修時間外です。オンライン回はLarkのビデオ会議で講師と対話しながら進めます。日程・会場は貴社と調整します。</p>
+        </div>
+        <div class="pdf-box" data-reveal>
+          <p class="pdf-box-name"><strong>通常コース 実践カリキュラム</strong>PDF・全10ページ・2.35MB</p>
+          <div class="pdf-box-actions">
+            <a class="button button-secondary" href="/assets/pdf/sfl-lark-standard-15h.pdf?v=20261215" data-pdf-view="standard" target="_blank" rel="noopener" aria-label="通常コースのPDFを見る">PDFを見る</a>
+            <a class="button button-primary" href="/assets/pdf/sfl-lark-standard-15h.pdf?v=20261215" download="SFL_LarkDX研修_通常コース_実践カリキュラム.pdf" aria-label="通常コースのPDFをダウンロード">PDFをダウンロード</a>
+          </div>
         </div>
       </div>
     </section>
@@ -287,28 +361,24 @@
     <section class="section section-cream" id="outputs" aria-labelledby="outputs-title">
       <div class="shell stack-lg">
         <div class="section-head mt-0" data-reveal>
-          <p class="eyebrow">06 / Use Cases &amp; Outputs</p>
-          <h2 id="outputs-title">学んだ操作を、いつもの仕事に</h2>
-          <p class="lead">研修で学ぶ入力・共有・集計・自動通知は、さまざまな業務に活用できます。</p>
+          <p class="eyebrow">06 / Exercise &amp; Outputs</p>
+          <h2 id="outputs-title">再見積をすると、合計額が変わるのはなぜ？</h2>
         </div>
-        <div class="grid grid-3">
-          <article class="card" data-reveal><span class="card-num">01</span><h3>顧客・案件管理</h3><p>顧客情報、対応履歴、担当者、次回連絡日を一つのBaseに。</p></article>
-          <article class="card" data-reveal><span class="card-num">02</span><h3>日報・売上管理</h3><p>フォームで日報を集め、店舗別・担当者別に集計。</p></article>
-          <article class="card" data-reveal><span class="card-num">03</span><h3>問い合わせ受付</h3><p>フォーム送信をきっかけに、担当者へLarkで通知。</p></article>
-          <article class="card" data-reveal><span class="card-num">04</span><h3>採用・応募者管理</h3><p>応募情報、面談日、選考状況をチームで共有。</p></article>
-          <article class="card" data-reveal><span class="card-num">05</span><h3>在庫・備品管理</h3><p>品目と数量を管理し、補充が必要な状態を確認。</p></article>
-          <article class="card" data-reveal><span class="card-num">06</span><h3>進捗ダッシュボード</h3><p>件数や対応状況をグラフにまとめ、会議で共有。</p></article>
+        <div class="worked-example" data-reveal>
+          <p>備品の見積を18,000円から20,000円に改訂し、資材15,000円と合算します。正しい合計は<strong>35,000円</strong>。53,000円なら、古い見積も含まれています。別の担当者が2件の有効な見積と承認状況をたどれるか確かめます。</p>
+          <p class="note">演習はすべて架空の依頼票と演習用の台帳で行います。数値は教材上の判定基準です。</p>
         </div>
-        <p class="note">機能・上限はLarkの契約プランにより異なります。実習ではテスト用データを使い、実運用前に共有権限と通知先を確認します。</p>
+        <p data-reveal><a class="text-link" href="/lark-training/home-nursing/#case">訪問看護の実習例を見る<span class="arrow" aria-hidden="true">→</span></a></p>
         <div class="stack" data-reveal>
           <h3>研修で整える、4つの成果物</h3>
           <ul class="topic-list">
-            <li><span class="num">01</span><div><h3>実習で作成するBase</h3><p>管理項目・担当・進捗を整理し、必要なテーブルを関連付けた業務台帳</p></div></li>
-            <li><span class="num">02</span><div><h3>入力フォーム</h3><p>必要な情報を迷わず入力できる受付画面</p></div></li>
-            <li><span class="num">03</span><div><h3>集計・通知の設定</h3><p>状況を確認する画面と、担当者への通知</p></div></li>
-            <li><span class="num">04</span><div><h3>運用手順</h3><p>更新担当・共有範囲・使い方をまとめたDocsと、完成報告</p></div></li>
+            <li><span class="num">01</span><div><h3>見積受付票と受付台帳</h3><p>必須項目と、記入不足の依頼を確認待ちに振り分ける条件</p></div></li>
+            <li><span class="num">02</span><div><h3>顧客・案件・見積の版を結ぶ台帳</h3><p>改訂履歴を残したまま、有効な版だけを顧客別に集計する仕組み</p></div></li>
+            <li><span class="num">03</span><div><h3>承認の自動通知と集計画面</h3><p>承認待ちになった案件だけを責任者に通知し、未回答件数と見積額を確認する画面</p></div></li>
+            <li><span class="num">04</span><div><h3>引き継ぎ手順書</h3><p>受付・更新・確認の手順をDocsにまとめ、代行者が回答まで進められるか検証した記録</p></div></li>
           </ul>
         </div>
+        <p class="note">機能・上限はLarkの契約プランにより異なります。職場で使う場合は、実運用前に共有権限と通知先を確認します。</p>
       </div>
     </section>
 
@@ -317,18 +387,18 @@
         <div class="section-head" data-reveal>
           <p class="eyebrow">07 / Price</p>
           <h2 id="price-title">研修の料金</h2>
-          <p class="lead">全5回・合計15時間（対面9時間＋オンライン6時間）。料金はお一人さまあたりです。</p>
+          <p class="lead">通常コースは全5回・合計15時間（対面9時間＋オンライン6時間）。料金はお一人さまあたりです。Larkの利用料は別途必要です。</p>
         </div>
         <div class="grid grid-2">
           <article class="card price-card" data-reveal>
             <div class="card-head"><span class="tag">基本研修料</span><span class="price-meta">1名あたり</span></div>
-            <h3>企業向け15時間研修</h3>
+            <h3>通常コース（15時間）</h3>
             <p class="price"><small>¥</small>360,000<em>税別（税込396,000円）</em></p>
             <p class="note">24,000円×15時間</p>
             <ul class="check-list">
               <li>全15時間・対面9時間＋オンライン6時間</li>
               <li>企業単位で日程・会場を調整</li>
-              <li>自社Baseの作成・発表・改善</li>
+              <li>演習用の台帳と引き継ぎ手順書の作成</li>
               <li>予習・復習用の動画教材</li>
             </ul>
             <details class="disclosure"><summary><span class="label">人数別の基本研修料を見る</span></summary><div class="disclosure-body">
@@ -347,15 +417,10 @@
             </div></details>
           </article>
           <article class="card" data-reveal>
-            <div class="card-head"><span class="tag tag-outline">助成金を利用した場合の試算</span></div>
-            <h3>経費助成75％の場合</h3>
-            <p>受講料360,000円が全額対象経費と認められる中小企業の、税別ベースの試算です。助成金の利用有無で基本研修料は変わりません。</p>
-            <div class="estimate">
-              <p>経費助成後の研修費負担 <strong>90,000円</strong></p>
-              <p class="note">360,000円 − 経費助成270,000円</p>
-              <p>別途、所定労働時間内の対象訓練への賃金助成 <strong>1,000円 × 15時間 ＝ 15,000円</strong></p>
-            </div>
-            <p class="note">支給条件を満たす場合の目安です。消費税・別途費用は含みません。研修費はいったん全額をお支払いいただき、助成金は審査後の支給です。Lark利用料・交通費・追加支援の有無など、実施条件と最終金額はお見積もりでご確認ください。動画は予習・復習用で、試算の助成対象時間に含めていません。</p>
+            <div class="card-head"><span class="tag tag-outline">訪問看護事業所向けコース</span></div>
+            <h3>受講人数と開催条件に合わせてお見積もり</h3>
+            <p>訪問看護事業所向けコース（全7回・15時間）の研修料は、受講人数と開催条件を伺い、事前にお見積もりします。</p>
+            <p><a class="text-link" href="/lark-training/home-nursing/#guide">訪問看護コースの受講案内を見る<span class="arrow" aria-hidden="true">→</span></a></p>
           </article>
         </div>
       </div>
@@ -364,19 +429,19 @@
     <section class="section section-cream" id="grant" aria-labelledby="grant-title">
       <div class="shell">
         <div class="section-head" data-reveal>
-          <p class="eyebrow">08 / Subsidy｜人材開発支援助成金・2026年度</p>
+          <p class="eyebrow">08 / Subsidy｜人材開発支援助成金</p>
           <h2 id="grant-title">Larkによる業務改善を、人材育成の計画に</h2>
-          <p class="lead">人材開発支援助成金「事業展開等リスキリング支援コース」の活用を検討できます。Larkを使うことだけで対象が決まるものではなく、自社のDX計画と研修内容の関係を確認します。</p>
+          <p class="lead">人材開発支援助成金「事業展開等リスキリング支援コース」の活用をご検討いただけます。対象となる内容・時間・経費は、事業所のDX計画、受講者の職務、受講実績などをもとに管轄労働局が審査します。</p>
         </div>
         <div class="two-col">
           <div class="stack" data-reveal>
-            <h3>企業向け15時間研修の助成目安（中小企業の通常分）</h3>
+            <h3>通常コースの研修時間と助成の関係</h3>
             <dl class="def-table">
-              <dt>経費助成率</dt><dd>75％（対象経費に適用・上限あり）</dd>
-              <dt>賃金助成</dt><dd>1人・対象訓練1時間あたり1,000円</dd>
-              <dt>研修の実訓練時間</dt><dd>15時間（休憩・事前自習を除く）</dd>
+              <dt>研修時間</dt><dd>15時間（休憩・事前準備・自習を除く）</dd>
+              <dt>共通基礎</dt><dd>2時間（基本操作・基礎知識・汎用的な練習）</dd>
+              <dt>職務別演習</dt><dd>13時間（780分）。制度上必要な10時間を3時間上回る計画</dd>
             </dl>
-            <p><a class="text-link" href="/reskilling-subsidy-simulator/">人材開発支援助成金の費用を試算する<span class="arrow" aria-hidden="true">→</span></a></p>
+            <p class="note">13時間は職務別演習の計画値で、助成対象時間の確定値ではありません。賃金助成は対象職務との関連、所定労働時間内の実受講時間などの要件に基づき、労働局が個別に判断します。所定労働時間外に受講した時間は賃金助成の対象外です。</p>
           </div>
           <div class="card" data-reveal>
             <h3>利用を検討する際の主な確認事項</h3>
@@ -390,9 +455,9 @@
         </div>
         <div class="notice-box" style="margin-top:24px" data-reveal>
           <strong>必ずご確認ください</strong>
-          <p>助成対象と認められる訓練時間・経費は労働局の判断となり、対象可否や支給を保証するものではありません。掲載は主な条件で、全要件を網羅するものではありません。申請には事業主による手続きが必要です。研修開始前に、管轄労働局または専門家へ必ずご確認ください。</p>
-          <p><a class="text-link" href="https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/koyou/kyufukin/d01-1.html" target="_blank" rel="noopener noreferrer">厚生労働省の制度情報<span class="arrow" aria-hidden="true">↗</span><span class="visually-hidden">（新しいタブで開く）</span></a>　<a class="text-link" href="https://www.mhlw.go.jp/content/11800000/001699791.pdf" target="_blank" rel="noopener noreferrer">令和8年度・詳細案内（PDF、助成額はP37）<span class="arrow" aria-hidden="true">↗</span><span class="visually-hidden">（新しいタブで開く）</span></a></p>
-          <p class="note">2026年9月9日確認</p>
+          <p>支給を保証するものではありません。掲載は主な条件で、全要件を網羅するものではありません。申請には事業主による手続きが必要です。研修開始前に、管轄労働局または社会保険労務士へ必ずご確認ください。</p>
+          <p><a class="text-link" href="https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/koyou/kyufukin/d01-1.html#1005" target="_blank" rel="noopener noreferrer">厚生労働省の制度案内<span class="arrow" aria-hidden="true">↗</span><span class="visually-hidden">（新しいタブで開く）</span></a>　<a class="text-link" href="https://www.mhlw.go.jp/content/11800000/001731978.pdf" target="_blank" rel="noopener noreferrer">事業展開等リスキリング支援コースのご案内（令和8年8月3日版・PDF）<span class="arrow" aria-hidden="true">↗</span><span class="visually-hidden">（新しいタブで開く）</span></a></p>
+          <p class="note">2026年12月15日確認</p>
         </div>
       </div>
     </section>
@@ -418,15 +483,16 @@
       <div class="shell">
         <div class="section-head" data-reveal>
           <p class="eyebrow">10 / FAQ</p>
-          <h2 id="faq-title">Lark企業研修のよくあるご質問</h2>
+          <h2 id="faq-title">Lark DX研修のよくあるご質問</h2>
         </div>
         <div class="faq-list">
-          <details class="disclosure"><summary><span class="num">01</span><span class="label">Larkをまったく触ったことがない社員がいても大丈夫ですか？</span></summary><div class="disclosure-body"><p>はい。事前準備（DAY0）でインストールと初期設定をご案内し、研修はチャットや資料共有などの基本から進めます。プログラミングの経験は不要です。</p></div></details>
-          <details class="disclosure"><summary><span class="num">02</span><span class="label">研修は、どのような形式・日程で実施しますか？</span></summary><div class="disclosure-body"><p>全5回・合計15時間で、たとえばDAY1は対面5時間、DAY2〜4は各2時間のオンライン（同時双方向）、DAY5は対面4時間です。各回の時間配分・日程・会場は企業ごとに調整し、連続した日程である必要はありません。DAY0の事前準備は研修時間に含めません。</p></div></details>
-          <details class="disclosure"><summary><span class="num">03</span><span class="label">研修では、どのようなBaseを作りますか？</span></summary><div class="disclosure-body"><p>フォームでのデータ収集、ビューでの整理、テーブルの関連付けなど、全5回のカリキュラムに沿ってBaseを作成します。入力・共有・集計・自動通知までの流れを実習します。</p></div></details>
-          <details class="disclosure"><summary><span class="num">04</span><span class="label">個人や個人事業主も参加できますか？</span></summary><div class="disclosure-body"><p>一般参加枠をご利用いただけます。1時間あたり24,000円（税別）で、参加できる回と日程をご案内します。個人負担での受講や、雇用保険被保険者ではない事業主本人の受講は、このページの法人向け助成金試算の対象ではありません。</p></div></details>
-          <details class="disclosure"><summary><span class="num">05</span><span class="label">Larkの利用料は研修費に含まれますか？</span></summary><div class="disclosure-body"><p>含まれません。Larkの利用料は研修費とは別です。必要な機能・利用人数・データ量に合わせて、受講前にプランと費用をご確認いただきます。すでにLarkを利用中の企業は、現在の環境を確認して進めます。</p></div></details>
-          <details class="disclosure"><summary><span class="num">06</span><span class="label">Lark研修を受ければ、必ず助成金が支給されますか？</span></summary><div class="disclosure-body"><p>いいえ。企業のDX計画、受講者、訓練内容・時間、経費負担などの要件を満たす必要があり、支給可否は労働局が審査します。基本操作だけの講習が一律に対象になるわけではないため、研修開始前に管轄労働局または社会保険労務士へ確認します。</p></div></details>
+          <details class="disclosure"><summary><span class="num">01</span><span class="label">Larkをまったく触ったことがない社員がいても大丈夫ですか？</span></summary><div class="disclosure-body"><p>はい。事前準備（DAY0）でログインと演習用Baseの準備をご案内し、研修はチャットや資料共有などの基本から進めます。プログラミングの経験は不要です。</p></div></details>
+          <details class="disclosure"><summary><span class="num">02</span><span class="label">研修は、どのような形式・日程で実施しますか？</span></summary><div class="disclosure-body"><p>通常コースは全5回・合計15時間で、DAY1は対面5時間、DAY2〜4は各2時間のオンライン（同時双方向）、DAY5は対面4時間です。日程・会場は企業ごとに調整し、連続した日程である必要はありません。DAY0の事前準備は研修時間に含めません。</p></div></details>
+          <details class="disclosure"><summary><span class="num">03</span><span class="label">研修では、どのようなBaseを作りますか？</span></summary><div class="disclosure-body"><p>通常コースでは、架空の顧客「青葉商店」の見積依頼を題材に、受付フォーム、顧客・案件・見積の版を結ぶ台帳、価格承認の自動通知、未回答件数と見積額の集計画面を作ります。実際の顧客データは使いません。</p></div></details>
+          <details class="disclosure"><summary><span class="num">04</span><span class="label">業種別の研修はありますか？</span></summary><div class="disclosure-body"><p>訪問看護事業所向けのコースがあります。訪問予定の変更や訪問看護指示書の更新、多職種の申し送りを題材にした全7回・15時間のオンライン研修です。内容は<a href="/lark-training/home-nursing/">訪問看護事業所向け Lark DX研修</a>のページでご案内しています。</p></div></details>
+          <details class="disclosure"><summary><span class="num">05</span><span class="label">個人や個人事業主も参加できますか？</span></summary><div class="disclosure-body"><p>一般参加枠をご利用いただけます。1時間あたり24,000円（税別）で、参加できる回と日程をご案内します。個人負担での受講や、雇用保険被保険者ではない事業主本人の受講は、法人向けの人材開発支援助成金の対象になりません。</p></div></details>
+          <details class="disclosure"><summary><span class="num">06</span><span class="label">Larkの利用料は研修費に含まれますか？</span></summary><div class="disclosure-body"><p>含まれません。Larkの利用料は研修費とは別です。必要な機能・利用人数・データ量に合わせて、受講前にプランと費用をご確認いただきます。すでにLarkを利用中の企業は、現在の環境を確認して進めます。</p></div></details>
+          <details class="disclosure"><summary><span class="num">07</span><span class="label">人材開発支援助成金を利用できますか？</span></summary><div class="disclosure-body"><p>「事業展開等リスキリング支援コース」の活用をご検討いただけます。対象となる内容・時間・経費は、事業所のDX計画、受講者の職務、受講実績などをもとに管轄労働局が審査します。支給を保証するものではありません。研修開始前に管轄労働局または社会保険労務士にご確認ください。</p></div></details>
         </div>
         <p class="note" style="margin-top:20px">本研修は合同会社SFLが提供するLark活用研修で、Eyelash Salon LUCIAが協賛しています。Larkの名称およびロゴは各権利者に帰属します。</p>
       </div>
@@ -436,7 +502,7 @@
       <div class="shell">
         <p class="eyebrow">Lark × Training</p>
         <h2 id="cta-title">自社の業務を改善できる担当者を、<br>一緒に育てませんか</h2>
-        <p>60分無料相談で、改善したい業務と受講する方の状況を伺い、日程・会場・人数に合わせた実施条件をご提案します。</p>
+        <p>60分無料相談で、受講する方の職種や人数、改善したい業務を伺い、日程・会場・人数に合わせた実施条件をご提案します。</p>
         <div class="hero-actions">
           <a class="button button-consult" href="/contact/">60分無料相談へ<span class="arrow" aria-hidden="true">→</span></a>
         </div>
