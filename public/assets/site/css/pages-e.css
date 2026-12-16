@@ -13,7 +13,7 @@ main { word-break: auto-phrase; }
 }
 .course-cover img { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; object-position: top; border: 1px solid var(--line); border-bottom: 0; border-radius: var(--radius-sm) var(--radius-sm) 0 0; box-shadow: var(--shadow); }
 .course-cover:hover img { border-color: var(--navy); }
-.course-pick-card-body { display: flex; flex-direction: column; gap: 12px; padding: 4px 24px 24px; flex: 1; }
+.course-pick-card-body { display: flex; flex-direction: column; gap: 12px; padding: 4px 20px 20px; flex: 1; }
 .course-pick-card-body h3 { font-size: 1.3rem; }
 .course-target { font-size: .9rem; color: var(--navy); font-weight: var(--fw-heading); }
 .course-time { display: flex; flex-wrap: wrap; gap: 4px 12px; font-size: .9rem; color: var(--muted); }
