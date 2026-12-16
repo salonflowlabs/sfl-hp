@@ -1,4 +1,4 @@
-/* 研修PDFの閲覧画面（/lark-training/ と /lark-training/home-nursing/）
+/* 研修PDFの閲覧画面（/lark-training/ と業種別ページ）
  * 「PDFを見る」は <a href="PDF" data-pdf-view="キー"> で書く。JS が動かない端末ではPDFがそのまま開く。
  * 閲覧画面ではPDFを書き出したページ画像（assets/pdf/preview/）を1枚ずつ読み込む。
  * PDFを差し替えたら scripts/pdf-previews.swift で画像を作り直し、下の pages と各ページの「全◯ページ・◯MB」を合わせる。 */
@@ -29,6 +29,33 @@
         '/assets/pdf/preview/home-nursing-p07.jpg', '/assets/pdf/preview/home-nursing-p08.jpg',
         '/assets/pdf/preview/home-nursing-p09.jpg', '/assets/pdf/preview/home-nursing-p10.jpg',
         '/assets/pdf/preview/home-nursing-p11.jpg', '/assets/pdf/preview/home-nursing-p12.jpg'
+      ]
+    },
+    beauty: {
+      title: '美容サロン向け Lark DX研修 カリキュラム',
+      pdf: '/assets/pdf/sfl-lark-beauty-15h.pdf?v=20261216',
+      file: 'SFL_美容サロン向けLarkDX研修_カリキュラム.pdf',
+      width: 1400, height: 787,
+      pages: [
+        '/assets/pdf/preview/beauty-p01.jpg', '/assets/pdf/preview/beauty-p02.jpg',
+        '/assets/pdf/preview/beauty-p03.jpg', '/assets/pdf/preview/beauty-p04.jpg',
+        '/assets/pdf/preview/beauty-p05.jpg', '/assets/pdf/preview/beauty-p06.jpg',
+        '/assets/pdf/preview/beauty-p07.jpg', '/assets/pdf/preview/beauty-p08.jpg',
+        '/assets/pdf/preview/beauty-p09.jpg', '/assets/pdf/preview/beauty-p10.jpg',
+        '/assets/pdf/preview/beauty-p11.jpg', '/assets/pdf/preview/beauty-p12.jpg'
+      ]
+    },
+    manufacturing: {
+      title: '製造業向け Lark DX研修 実践カリキュラム',
+      pdf: '/assets/pdf/sfl-lark-manufacturing-15h.pdf?v=20261216',
+      file: 'SFL_製造業向けLarkDX研修_実践カリキュラム.pdf',
+      width: 1400, height: 989,
+      pages: [
+        '/assets/pdf/preview/manufacturing-p01.jpg', '/assets/pdf/preview/manufacturing-p02.jpg',
+        '/assets/pdf/preview/manufacturing-p03.jpg', '/assets/pdf/preview/manufacturing-p04.jpg',
+        '/assets/pdf/preview/manufacturing-p05.jpg', '/assets/pdf/preview/manufacturing-p06.jpg',
+        '/assets/pdf/preview/manufacturing-p07.jpg', '/assets/pdf/preview/manufacturing-p08.jpg',
+        '/assets/pdf/preview/manufacturing-p09.jpg', '/assets/pdf/preview/manufacturing-p10.jpg'
       ]
     }
   };

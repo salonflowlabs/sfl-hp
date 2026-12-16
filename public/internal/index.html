@@ -50,7 +50,7 @@
         <div class="table-scroll"><table>
           <thead><tr><th>項目</th><th>現在の実装</th><th>決めること</th></tr></thead>
           <tbody>
-            <tr><td><span class="st st-temp">暫定</span> 訪問看護コースの研修料</td><td>/lark-training/home-nursing/ と /lark-training/#price は「受講人数と開催条件を伺い、事前にお見積もりします」（改訂指示書 2026-12-14 の指定文言）。/services/#lark-education の「各研修1名あたり360,000円（税別）」は通常コースとAI研修の料金のまま</td><td>訪問看護コースの金額。決まったら両ページと /services/ のチップ・JSON-LD（offers）を直す</td></tr>
+            <tr><td><span class="st st-temp">暫定</span> 業種別コース（訪問看護・美容サロン・製造業）の研修料</td><td>/lark-training/home-nursing/ と /lark-training/#price は「受講人数と開催条件を伺い、事前にお見積もりします」（改訂指示書 2026-12-14 の指定文言）。/services/#lark-education の「各研修1名あたり360,000円（税別）」は通常コースとAI研修の料金のまま</td><td>各業種別コースの金額（2026-12-16、美容サロン・製造業も訪問看護と同じ「お見積もり」とオーナーが決定）。決まったら各ページ・/lark-training/#price と /services/ のチップ・JSON-LD（offers）を直す</td></tr>
             <tr><td><span class="st st-temp">暫定</span> 訪問看護コースの内容（指示書とPDFの版違い）</td><td>改訂指示書（2026-12-14）の原稿は全5回・対面9時間＋オンライン6時間・「玄関の段差」の事例だったが、受け取ったPDF（SFL_訪問看護LarkDX研修_全7回15時間.pdf、全12ページ）は全7回・オンラインのみ。2026-12-15 オーナーの判断でPDFに合わせてページを作成（事例は #case にPDFの演習例を使用）</td><td>—（指示書の旧原稿は使わない）</td></tr>
             <tr><td><span class="st st-temp">暫定</span> 公開ドメイン</td><td>canonical・OG・JSON-LD・sitemap・robots を <code>https://salonflowlab.com</code> で統一</td><td>新ドメインにするか。変える場合は一括置換（<code>rg -l "salonflowlab.com" public</code>）</td></tr>
             <tr><td><span class="st st-temp">暫定</span> /what-is-lark/ の置き換え比較のツールロゴ</td><td>ロゴは <code>/assets/site/img/tools/</code>。Wikimedia Commons の公式ロゴSVG（LINE・Slack・Word・Excel・OneDrive・Teams・Outlook・Googleドキュメント／スプレッドシート／カレンダー／Meet・Notion・Confluence・Zoom・Dropbox・Salesforce。Outlook・Confluence はトップの「Larkとは」の図で使用）、TimeTree公式ブランドキットのシンボル、各社サイトのファビコン（Eight・ギガファイル便）。Chatwork は kubell の利用規約に同意して入手した正規のロゴマーク単体（無加工、Web最小16px以上・白背景）。Appleのメモ・カレンダー・リマインダーは Apple の規定で第三者のロゴ・アイコン使用が認められないため、自作の汎用アイコン（<code>memo.svg</code> <code>calendar.svg</code> <code>reminder.svg</code>）＋名称に「（Apple）」を併記</td><td>公開前に各社のブランド規定を確認（競合比較・乗り換え訴求でのロゴ使用が許されるか）。Zoom は正方形アイコンが無くワードマークを使用</td></tr>
@@ -164,6 +164,8 @@
             <tr><td>法人向けLark DX研修（通常コース）／SFL AI研修</td><td>全5回・計15時間・1名あたり360,000円（税別）、1回最大5名。Lark研修は各回の時間配分を研修先と調整（例：5＋2＋2＋2＋4時間）、AI研修は3時間×5コマ</td><td>/services/#lark-education、/lark-training/、/ai-dx-training/、/reskilling-subsidy-simulator/</td></tr>
             <tr><td>人材開発支援助成金の試算</td><td>経費助成75％で負担目安90,000円／人（税抜ベース）、賃金助成15,000円／人</td><td>/reskilling-subsidy-simulator/（2026-12-15、改訂指示書により /lark-training/ から固定試算と試算ページへのリンクを外し、厚労省の制度案内（令和8年8月3日版）へのリンクに変更）</td></tr>
             <tr><td>訪問看護事業所向け Lark DX研修</td><td>全7回・計15時間（休憩込み15時間35分）・オンラインのみ。研修料はお見積もり</td><td>/lark-training/#courses、/lark-training/#price、/lark-training/home-nursing/</td></tr>
+            <tr><td>美容サロン向け Lark DX研修</td><td>全7回・計15時間（休憩込み15時間35分）・オンラインのみ。研修料はお見積もり</td><td>/lark-training/#courses、/lark-training/#price、/lark-training/beauty/</td></tr>
+            <tr><td>製造業向け Lark DX研修</td><td>全5回・計15時間（対面9時間＋オンライン6時間、休憩込み15時間25分）。研修料はお見積もり</td><td>/lark-training/#courses、/lark-training/#price、/lark-training/manufacturing/</td></tr>
             <tr><td>個人向け講座の表示価格（Lark導入講座・AI導入講座・官公庁入札講座）</td><td>正規の受講料 各180,000円（税別）。Lark 10時間／AI 10時間（体験編4＋仕事編6）／官公庁入札 7.5時間（90分×5コマ）。期別の料金・割引は詳細ページだけ</td><td>/courses/（本文・JSON-LD）。期別料金は /ai-course/#price・/public-procurement-course/</td></tr>
             <tr><td>SFL Larkサポートデスク</td><td>月額980円（税別）</td><td>/support-desk/、/services/#lark-flow-one、/lark-dx/、/public-procurement-course/</td></tr>
             <tr><td>Claude Code・Codex×Lark 初期設定</td><td>2時間・99,000円（税込）</td><td>/services/#ai-setup、/ai-setup/#price</td></tr>
@@ -211,6 +213,8 @@
             <tr><td>個人向け講座</td><td><a href="/courses/">/courses/</a></td><td>新設（旧 /lark-dx/ の個人向け講座・/services/ の講座と Academy の案内を集約）</td></tr>
             <tr><td>Lark DX研修（研修コース一覧・通常コース）</td><td><a href="/lark-training/">/lark-training/</a></td><td>ChatGPTサイト sfl-reskilling-2026（2026-09-28 移設）。2026-12-15、改訂指示書（2026-12-14）で冒頭に2コースの一覧（#courses）と各コースのPDF（/assets/pdf/、閲覧画面は pdf-viewer.js）を置き、本文を見積業務の通常コース（#standard）に差し替え</td></tr>
             <tr><td>訪問看護事業所向け Lark DX研修</td><td><a href="/lark-training/home-nursing/">/lark-training/home-nursing/</a></td><td>2026-12-15 新設。内容はPDF「SFL_訪問看護LarkDX研修_全7回15時間」（全12ページ）に合わせた</td></tr>
+            <tr><td>美容サロン向け Lark DX研修</td><td><a href="/lark-training/beauty/">/lark-training/beauty/</a></td><td>2026-12-16 新設。内容はPDF「SFL_美容サロン向けLarkDX研修_全7回15時間」（全12ページ）に合わせた。研修料はお見積もり</td></tr>
+            <tr><td>製造業向け Lark DX研修</td><td><a href="/lark-training/manufacturing/">/lark-training/manufacturing/</a></td><td>2026-12-16 新設。内容はPDF「製造業向けDX(Lark)活用研修_実践カリキュラム」（全10ページ）に合わせた。PDFの表紙は「グループ共通カリキュラム」「両社で使える」の表記のまま掲載。研修料はお見積もり</td></tr>
             <tr><td>SFL AI導入講座</td><td><a href="/ai-course/">/ai-course/</a></td><td>ChatGPTサイト sfl-codex-app-bootcamp（2026-09-28 移設）</td></tr>
             <tr><td>SFL 官公庁入札講座</td><td><a href="/public-procurement-course/">/public-procurement-course/</a></td><td>ChatGPTサイト sfl-public-procurement（2026-09-28 移設）</td></tr>
             <tr><td>SFL Academy</td><td><a href="/academy/">/academy/</a></td><td>ChatGPTサイト sfl-lark-graduate-community（2026-09-28 移設）</td></tr>

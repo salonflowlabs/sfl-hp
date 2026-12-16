@@ -26,6 +26,7 @@ main { word-break: auto-phrase; }
 .shell > .pdf-box, .stack-lg > .pdf-box, .page-hero .pdf-box { max-width: 720px; }
 .stack-lg > .pdf-box { margin-top: 8px; }
 .pdf-box-name { font-size: .92rem; color: var(--ink); }
+.pdf-box-meta { white-space: nowrap; }
 .pdf-box-name strong { color: var(--navy); font-weight: var(--fw-heading); margin-right: 8px; }
 .pdf-box-actions { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
 .pdf-box-actions .button { min-height: 48px; padding: 10px 14px; font-size: .92rem; justify-content: center; }
