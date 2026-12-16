@@ -33,7 +33,7 @@
     },
     beauty: {
       title: '美容サロン向け Lark DX研修 カリキュラム',
-      pdf: '/assets/pdf/sfl-lark-beauty-15h.pdf?v=20261216',
+      pdf: '/assets/pdf/sfl-lark-beauty-15h.pdf?v=20261216-2',
       file: 'SFL_美容サロン向けLarkDX研修_カリキュラム.pdf',
       width: 1400, height: 787,
       pages: [
@@ -47,7 +47,7 @@
     },
     manufacturing: {
       title: '製造業向け Lark DX研修 実践カリキュラム',
-      pdf: '/assets/pdf/sfl-lark-manufacturing-15h.pdf?v=20261216',
+      pdf: '/assets/pdf/sfl-lark-manufacturing-15h.pdf?v=20261216-2',
       file: 'SFL_製造業向けLarkDX研修_実践カリキュラム.pdf',
       width: 1400, height: 989,
       pages: [
