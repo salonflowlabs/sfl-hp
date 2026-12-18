@@ -13,7 +13,7 @@
 
 1. PDFを `public/assets/pdf/sfl-lark-<key>-15h.pdf` に置く
 2. 閲覧用画像を作る：`swift scripts/pdf-previews.swift public/assets/pdf/sfl-lark-<key>-15h.pdf public/assets/pdf/preview <key>`
-   - 業種別コースは表紙画像を使わないので、`--cover` は付けない（通常コースだけ付ける）
+   - 一覧のカードに表紙を出すので、`--cover` を付けて `<key>-cover.jpg` も作る
 3. `public/assets/site/js/pdf-viewer.js` の `DOCS` に `<key>` を足す
    - `title`：`◯◯向け Lark DX研修 カリキュラム`（`◯◯向け` の部分が、検査でコース名として使われる）
    - `pdf`：`/assets/pdf/sfl-lark-<key>-15h.pdf?v=<日付>`
@@ -33,7 +33,7 @@
 
 | 場所 | 直すところ |
 |---|---|
-| `public/lark-training/index.html` | コース一覧の業種別カード（`id="course-<key>"`。左上の `industry-icon` に業種のアイコンを線画のSVGで入れる。24×24・線の太さ1.6・色は currentColor でほかのカードと同じ書き方）。料金欄「業種別コース」の文と `#guide` へのリンク。FAQ「業種別の研修はありますか？」の本文・リンク・JSON-LD（「◯つのコース」の数も）。meta description |
+| `public/lark-training/index.html` | コース一覧の業種別カード（`id="course-<key>"`。上に `industry-cover` で `<key>-cover.jpg` を入れ、本文は `industry-card-body` に入れる。ほかのカードと同じ書き方）。料金欄「業種別コース」の文と `#guide` へのリンク。FAQ「業種別の研修はありますか？」の本文・リンク・JSON-LD（「◯つのコース」の数も）。meta description |
 | `public/services/index.html` | `#lark-education` のリンク |
 | `public/sitemap.xml` | `https://salonflowlab.com/lark-training/<key>/` |
 | `public/internal/index.html` | 料金の掲載箇所・ページ一覧 |

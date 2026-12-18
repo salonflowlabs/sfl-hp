@@ -1,7 +1,7 @@
 // 研修PDFの閲覧用画像を書き出す（macOS 標準の PDFKit / ImageIO のみ使用）。
 // 使い方: swift scripts/pdf-previews.swift <PDF> <出力フォルダ> <名前の接頭辞> [--cover]
 // 例:     swift scripts/pdf-previews.swift public/assets/pdf/sfl-lark-standard-15h.pdf public/assets/pdf/preview standard --cover
-// 出力:   <接頭辞>-p01.<拡張子> … 各ページ（横幅1400px）。--cover を付けたときだけ <接頭辞>-cover.<拡張子>（1ページ目・横幅800px）も作る（表紙を一覧に出すのは通常コースだけ）
+// 出力:   <接頭辞>-p01.<拡張子> … 各ページ（横幅1400px）。--cover を付けたときだけ <接頭辞>-cover.<拡張子>（1ページ目・横幅800px）も作る（一覧のカードに出す表紙）
 // PDFを差し替えたら必ず実行し、pdf-viewer.js のページ数・拡張子とページ上の「全◯ページ・◯MB」も合わせる。
 import Foundation
 import PDFKit

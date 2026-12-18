@@ -28,15 +28,16 @@ main { word-break: auto-phrase; }
   .course-pick-main .course-pick-card-body { padding: 24px 28px; }
 }
 
-/* 業種別コース（小さいカード。PDFの表紙は各コースのページで見せる） */
+/* 業種別コース（表紙つきの小さいカード。業種が増えても列が増えるだけ） */
 .industry-pick { margin-top: 48px; display: grid; gap: 20px; }
 .industry-pick-head { display: grid; gap: 8px; max-width: 760px; }
 .industry-pick-head h3 { font-size: 1.3rem; }
 .industry-pick-head p { color: var(--muted); font-size: .95rem; }
 .industry-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 20px; }
-.industry-card { display: flex; flex-direction: column; gap: 10px; }
-.industry-card-head { display: flex; align-items: center; gap: 12px; }
-.industry-icon { flex: none; display: grid; place-items: center; width: 48px; height: 48px; border-radius: var(--radius-sm); background: var(--tint); color: var(--navy); }
+.industry-card { display: flex; flex-direction: column; padding: 0; overflow: hidden; }
+/* 業種別カードの上に PDF の表紙（押すとその場で PDF を表示） */
+.industry-cover { padding: 16px 16px 0; }
+.industry-card-body { display: flex; flex-direction: column; gap: 10px; padding: 16px 20px 20px; flex: 1; }
 .industry-card h4 { font-size: 1.12rem; }
 .industry-card-text { font-size: .92rem; }
 .industry-card-links { margin-top: auto; padding-top: 6px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px 16px; }
