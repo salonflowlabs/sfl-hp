@@ -19,7 +19,7 @@
     },
     'home-nursing': {
       title: '訪問看護事業所向け Lark DX研修 カリキュラム',
-      pdf: '/assets/pdf/sfl-lark-home-nursing-15h.pdf?v=20261215',
+      pdf: '/assets/pdf/sfl-lark-home-nursing-15h.pdf?v=20261219',
       file: 'SFL_訪問看護事業所向けLarkDX研修_カリキュラム.pdf',
       width: 1400, height: 787,
       pages: [
