@@ -6,8 +6,8 @@
   const DOCS = {
     standard: {
       title: 'Lark DX研修 通常コース 実践カリキュラム',
-      pdf: '/assets/pdf/sfl-lark-standard-15h.pdf?v=20261215',
-      file: 'SFL_LarkDX研修_通常コース_実践カリキュラム.pdf',
+      pdf: '/assets/pdf/sfl-lark-standard-15h.pdf?v=20261219-2',
+      file: 'SFL_LarkDX研修_通常コース_実践カリキュラム_20261219.pdf',
       width: 1400, height: 989,
       pages: [
         '/assets/pdf/preview/standard-p01.jpg', '/assets/pdf/preview/standard-p02.jpg',
@@ -19,8 +19,8 @@
     },
     'home-nursing': {
       title: '訪問看護事業所向け Lark DX研修 カリキュラム',
-      pdf: '/assets/pdf/sfl-lark-home-nursing-15h.pdf?v=20261219',
-      file: 'SFL_訪問看護事業所向けLarkDX研修_カリキュラム.pdf',
+      pdf: '/assets/pdf/sfl-lark-home-nursing-15h.pdf?v=20261219-2',
+      file: 'SFL_訪問看護事業所向けLarkDX研修_カリキュラム_20261219.pdf',
       width: 1400, height: 787,
       pages: [
         '/assets/pdf/preview/home-nursing-p01.jpg', '/assets/pdf/preview/home-nursing-p02.jpg',
@@ -33,8 +33,8 @@
     },
     beauty: {
       title: '美容サロン向け Lark DX研修 カリキュラム',
-      pdf: '/assets/pdf/sfl-lark-beauty-15h.pdf?v=20261216-2',
-      file: 'SFL_美容サロン向けLarkDX研修_カリキュラム.pdf',
+      pdf: '/assets/pdf/sfl-lark-beauty-15h.pdf?v=20261219-2',
+      file: 'SFL_美容サロン向けLarkDX研修_カリキュラム_20261219.pdf',
       width: 1400, height: 787,
       pages: [
         '/assets/pdf/preview/beauty-p01.jpg', '/assets/pdf/preview/beauty-p02.jpg',
@@ -47,8 +47,8 @@
     },
     manufacturing: {
       title: '製造業向け Lark DX研修 実践カリキュラム',
-      pdf: '/assets/pdf/sfl-lark-manufacturing-15h.pdf?v=20261216-2',
-      file: 'SFL_製造業向けLarkDX研修_実践カリキュラム.pdf',
+      pdf: '/assets/pdf/sfl-lark-manufacturing-15h.pdf?v=20261219-2',
+      file: 'SFL_製造業向けLarkDX研修_実践カリキュラム_20261219.pdf',
       width: 1400, height: 989,
       pages: [
         '/assets/pdf/preview/manufacturing-p01.jpg', '/assets/pdf/preview/manufacturing-p02.jpg',
